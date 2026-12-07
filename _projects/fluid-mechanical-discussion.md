@@ -3,7 +3,7 @@ layout: project
 title: Fluid Mechanical Dissection
 description: Strandbeest Assembly & Fluid Analysis
 technologies: CapCut
-image: strandbeest
+image: /assets/images/strandbeest.jpg
 ---
 
 ## Wind-Powered Strandbeest Teardown and Analysis
