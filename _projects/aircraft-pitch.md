@@ -3,7 +3,7 @@ layout: project
 title: Aircraft Pitch Control
 description: Pitch-tracking performance requirements for an MAE 3260 group project
 technologies: N/A
-image: /assets/images/pitch
+image: /assets/images/pitch.png
 ---
 
 For my MAE 3260 System Dynamics group project, we studied how an aircraft responds to a commanded change in pitch. My part was to define how closely the aircraft should follow the command and show how to evaluate that response.
